@@ -25,3 +25,6 @@ app/public/**
 app/public/textures/**
 !app/public/textures/leather-ox.webp
 !app/public/textures/leather-deep.webp
+docs/
+*.md
+**/*.md
