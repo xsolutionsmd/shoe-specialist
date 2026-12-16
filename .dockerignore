@@ -5,6 +5,7 @@
 !runtime/
 runtime/**
 !runtime/nginx.conf
+!runtime/entrypoint.sh
 !runtime/vite.config.mjs
 !app/
 app/**
