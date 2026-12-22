@@ -31,6 +31,7 @@ FROM nginxinc/nginx-unprivileged:1.27-alpine@sha256:65e3e85dbaed8ba248841d9d58a8
 ARG APP_REVISION=unknown
 ARG REVISION=${APP_REVISION}
 ARG APP_SOURCE_URL=unknown
+ENV APP_REVISION=${REVISION}
 LABEL org.opencontainers.image.revision="${REVISION}" \
       org.opencontainers.image.source="${APP_SOURCE_URL}"
 COPY runtime/nginx.conf /etc/nginx/nginx.conf
