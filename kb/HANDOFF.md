@@ -25,3 +25,7 @@ All three environments remain noindex until explicit business-owner indexing app
 ## Validation and next action
 
 See docs/VALIDATION.md, docs/STATIC_RUNTIME.md and docs/ORACLE_DEPLOYMENT.md. Finish the exact-commit check and release gates, then record all three live revisions and cleanup evidence in the coordinator's private release record. The final state command is xs_company.py status --slug shoe-specialist when the toolkit is installed.
+
+## December 22, 2026 hosting
+
+The Roost preview is https://shoe-specialist-sandbox.xsolutionsmd.com. The dev branch stays in Git with its separate work. The hosting change is limited to disabling its runtime in `ops.yaml`. Check both sites after release.

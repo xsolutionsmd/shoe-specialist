@@ -20,21 +20,9 @@ verified, what is next) and any KB file whose facts changed, in the same commit 
 the work. If the XSolutions skills are installed, `xs_company.py handoff` also
 refreshes the generated status block.
 
-## Branches and environments
-
-| Branch | Environment | URL |
-|---|---|---|
-| `main` | production | https://shoe-specialist.xsolutionsmd.com |
-| `derek-dev` | derek-dev | https://shoe-specialist-derek-dev.xsolutionsmd.com |
-| `abdul-dev` | abdul-dev | https://shoe-specialist-abdul-dev.xsolutionsmd.com |
-
-- There is no shared `dev` branch. Derek works on `derek-dev`; Abdul works on
-  `abdul-dev`. Pushing to your branch deploys **only** your preview.
-- Production changes go through a reviewed PR from a preview branch into `main`;
-  merging deploys production automatically. Merging into `main` needs release
-  authorization from Derek or Abdul for that change.
-- After a production release, merge `main` back into both preview branches.
-- Do not push to the other person's branch without asking them.
+## Hosting
+Read [purpose](docs/idea.md), [decisions](docs/decisions.md), [checks](KEEP.md) and the Roost guide. Use Gitea and Roost. Production is https://shoe-specialist.xsolutionsmd.com and the preview is https://shoe-specialist-sandbox.xsolutionsmd.com.
+Keep the dev branch and unpublished variations separate. Merging a reviewed PR to main requires release authorization from Derek or Abdul for that change. Never push to another person’s branch without their permission. The old personal preview instructions below are historical.
 
 ## Rules for this repository
 
@@ -84,10 +72,6 @@ is selected, verify a connected session before claiming observations.
 Record genuine failures and unknown observations; a missing connection is not a pass.
 Keep context caches, runtime recordings, credentials and developer tooling out of
 production images. Separate local, container, CI and live evidence in the validation record.
-
-## Branch contract
-
-This repository has no shared dev branch. Long-lived branches: `main` (production) and `derek-dev`, `abdul-dev` (personal preview environments). Wherever this guide says dev, use your own preview branch; promote with a reviewed PR from it into main, then merge main back into each preview branch.
 
 <!-- roost:guide:start -->
 Read [docs/roost/sandbox-and-production.md](docs/roost/sandbox-and-production.md) before working on this app.
